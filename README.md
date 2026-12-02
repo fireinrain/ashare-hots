@@ -78,7 +78,7 @@ ashare-hots --check
 ### 从源码安装
 
 ```bash
-git clone <your-repo-url> ashare-hots
+git clone https://github.com/fireinrain/ashare-hots.git
 cd ashare-hots
 uv sync
 ```

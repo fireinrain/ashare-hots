@@ -31,7 +31,10 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/awam-skills/stock-hots-skill"
+Homepage = "https://github.com/fireinrain/ashare-hots"
+Repository = "https://github.com/fireinrain/ashare-hots"
+Issues = "https://github.com/fireinrain/ashare-hots/issues"
+Changelog = "https://github.com/fireinrain/ashare-hots/blob/master/CHANGELOG.md"
 Upstream = "https://github.com/awam-skills/stock-hots-skill"
 
 [tool.hatch.version]
